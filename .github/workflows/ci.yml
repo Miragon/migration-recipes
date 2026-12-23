@@ -27,6 +27,13 @@ jobs:
       - name: Skill assets in sync with canonical files
         run: services/c7/operaton/tools/sync-skill.sh --check
 
+  plugins:
+    name: Claude Code plugins
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: Miragon/actions/validate-plugins@55d8928074c014e92dc1446023b7e00a6da3e7e5 # v1.1.0
+
   examples:
     name: Example ${{ matrix.example }}
     runs-on: ubuntu-latest
