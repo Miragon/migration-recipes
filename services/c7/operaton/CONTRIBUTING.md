@@ -41,7 +41,7 @@ Then run `tools/sync-skill.sh` and the checks below.
 
 ## Checks before a PR
 
-CI runs all of these checks except `claude plugin validate`, so run them locally first:
+CI runs all of these checks, `claude plugin validate` with `--strict`. Run them locally first:
 
 ```bash
 python3 tools/check-links.py ../../..              # relative links and #anchors in the whole repository
